@@ -6,6 +6,7 @@ import 'package:trail_a/Providers/profail_provider.dart';
 import 'package:trail_a/Screens/signup.dart';
 
 //update in Vscode
+//updete in git
 void main() {
   runApp(const MyApp());
 }
